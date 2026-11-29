@@ -5,6 +5,7 @@ using System.IO;
 using System.Collections;
 using SFB;
 using TMPro;
+using UnityEngine.InputSystem;
 
 public class MainMenu : MonoBehaviour
 {
@@ -14,6 +15,7 @@ public class MainMenu : MonoBehaviour
     public GameObject confirmationPanel;
     public GameObject settingsPanel;
     public GameObject loadingPanel;
+    public GameObject pausePanel;
 
     [Header("Камеры")]
     public GameObject menuCamera;
@@ -22,6 +24,7 @@ public class MainMenu : MonoBehaviour
     [Header("Элементы интерфейса")]
     public GameObject gameTitle;
     public GameObject trackListPanel;
+    public Image menuBackground; // <--- НОВОЕ ПОЛЕ ДЛЯ ФОНА КАНВАСА
 
     [Header("Элементы настроек")]
     public Slider volumeSlider;
@@ -34,6 +37,8 @@ public class MainMenu : MonoBehaviour
     public AudioSource audioSource;
 
     private string tracksFolderPath;
+    private string currentTrackPath;
+    private bool isPaused = false;
 
     void Start()
     {
@@ -43,9 +48,32 @@ public class MainMenu : MonoBehaviour
 
         if (trackListPanel != null) trackListPanel.SetActive(false);
         if (loadingPanel != null) loadingPanel.SetActive(false);
+        if (pausePanel != null) pausePanel.SetActive(false);
 
         LoadSettings();
         RefreshTrackList();
+    }
+
+    void Update()
+    {
+        if (Keyboard.current != null && Keyboard.current.escapeKey.wasPressedThisFrame)
+        {
+            if (gameCamera.activeSelf)
+            {
+                if (settingsPanel.activeSelf)
+                {
+                    OnSettingsBackButtonClicked();
+                }
+                else if (isPaused)
+                {
+                    ResumeGame();
+                }
+                else
+                {
+                    PauseGame();
+                }
+            }
+        }
     }
 
     public void OnPlayButtonClicked()
@@ -59,30 +87,24 @@ public class MainMenu : MonoBehaviour
 
     public void PlayTrack(string path)
     {
+        currentTrackPath = path;
         StartCoroutine(LoadAndPlayTrack(path));
     }
 
     IEnumerator LoadAndPlayTrack(string path)
     {
-        // 1. Включаем черный экран
         loadingPanel.SetActive(true);
-
-        // 2. ЖДЕМ ОДИН КАДР, чтобы экран успел отрисоваться
         yield return new WaitForEndOfFrame();
 
-        // 3. Прячем меню и переключаем камеру (под черным экраном)
         trackSelectionPanel.SetActive(false);
         trackListPanel.SetActive(false);
         menuCamera.SetActive(false);
         gameCamera.SetActive(true);
 
-        // 4. Ждем 2 секунды
-        yield return new WaitForSeconds(2f);
+        // ВЫКЛЮЧАЕМ ФОН КАНВАСА (чтобы увидеть игру)
+        if (menuBackground != null)
+            menuBackground.enabled = false;
 
-        // 5. Убираем черный экран, показываем игру
-        loadingPanel.SetActive(false);
-
-        // 6. Загружаем и играем музыку
         string uri = "file://" + path;
         using (UnityWebRequest www = UnityWebRequestMultimedia.GetAudioClip(uri, AudioType.MPEG))
         {
@@ -94,24 +116,100 @@ public class MainMenu : MonoBehaviour
             }
             else
             {
-                AudioClip clip = DownloadHandlerAudioClip.GetContent(www);
-                audioSource.clip = clip;
-                audioSource.Play();
+                audioSource.clip = DownloadHandlerAudioClip.GetContent(www);
             }
+        }
+
+        yield return new WaitForSeconds(2f);
+        loadingPanel.SetActive(false);
+        yield return new WaitForSeconds(2f);
+
+        if (audioSource.clip != null)
+        {
+            audioSource.Play();
         }
     }
 
-    public void ReturnToMenu()
+    // --- ЛОГИКА ПАУЗЫ ---
+    public void PauseGame()
     {
+        isPaused = true;
+        Time.timeScale = 0f;
+        audioSource.Pause();
+        pausePanel.SetActive(true);
+    }
+
+    public void ResumeGame()
+    {
+        isPaused = false;
+        Time.timeScale = 1f;
+        audioSource.UnPause();
+        pausePanel.SetActive(false);
+    }
+
+    public void RestartTrack()
+    {
+        if (string.IsNullOrEmpty(currentTrackPath)) return;
+
+        isPaused = false;
+        Time.timeScale = 1f;
+        pausePanel.SetActive(false);
         audioSource.Stop();
+
+        StartCoroutine(LoadAndPlayTrack(currentTrackPath));
+    }
+
+    public void ExitToMenuFromPause()
+    {
+        isPaused = false;
+        Time.timeScale = 1f;
+        audioSource.Stop();
+        currentTrackPath = "";
+
+        pausePanel.SetActive(false);
+
         gameCamera.SetActive(false);
         menuCamera.SetActive(true);
 
-        mainMenuPanel.SetActive(false);
-        trackSelectionPanel.SetActive(true);
-        trackListPanel.SetActive(true);
-        loadingPanel.SetActive(false);
+        // ВКЛЮЧАЕМ ФОН КАНВАСА ОБРАТНО
+        if (menuBackground != null)
+            menuBackground.enabled = true;
+
+        mainMenuPanel.SetActive(true);
+        gameTitle.SetActive(true);
+        trackSelectionPanel.SetActive(false);
+        trackListPanel.SetActive(false);
     }
+
+    // --- НАСТРОЙКИ ---
+    public void OnSettingsButtonClicked()
+    {
+        if (gameCamera.activeSelf) pausePanel.SetActive(false);
+        else mainMenuPanel.SetActive(false);
+
+        settingsPanel.SetActive(true);
+        gameTitle.SetActive(false);
+        saveSettingsButton.SetActive(false);
+    }
+
+    public void OnSettingsBackButtonClicked()
+    {
+        LoadSettings();
+        settingsPanel.SetActive(false);
+
+        if (gameCamera.activeSelf) pausePanel.SetActive(true);
+        else
+        {
+            mainMenuPanel.SetActive(true);
+            gameTitle.SetActive(true);
+        }
+    }
+
+    public void OnVolumeChanged(float value) { AudioListener.volume = value; saveSettingsButton.SetActive(true); }
+    public void OnFullscreenToggled(bool isFullscreen) { Screen.fullScreenMode = isFullscreen ? FullScreenMode.FullScreenWindow : FullScreenMode.Windowed; saveSettingsButton.SetActive(true); }
+    public void OnSaveSettingsClicked() { PlayerPrefs.SetFloat("GameVolume", volumeSlider.value); PlayerPrefs.SetInt("IsFullscreen", fullscreenToggle.isOn ? 1 : 0); PlayerPrefs.Save(); saveSettingsButton.SetActive(false); }
+
+    public void ReturnToMenu() { ExitToMenuFromPause(); }
 
     public void RefreshTrackList()
     {
@@ -141,42 +239,6 @@ public class MainMenu : MonoBehaviour
         }
     }
 
-    public void OnSettingsButtonClicked()
-    {
-        mainMenuPanel.SetActive(false);
-        settingsPanel.SetActive(true);
-        gameTitle.SetActive(false);
-        saveSettingsButton.SetActive(false);
-    }
-
-    public void OnVolumeChanged(float value)
-    {
-        AudioListener.volume = value;
-        saveSettingsButton.SetActive(true);
-    }
-
-    public void OnFullscreenToggled(bool isFullscreen)
-    {
-        Screen.fullScreenMode = isFullscreen ? FullScreenMode.FullScreenWindow : FullScreenMode.Windowed;
-        saveSettingsButton.SetActive(true);
-    }
-
-    public void OnSaveSettingsClicked()
-    {
-        PlayerPrefs.SetFloat("GameVolume", volumeSlider.value);
-        PlayerPrefs.SetInt("IsFullscreen", fullscreenToggle.isOn ? 1 : 0);
-        PlayerPrefs.Save();
-        saveSettingsButton.SetActive(false);
-    }
-
-    public void OnSettingsBackButtonClicked()
-    {
-        LoadSettings();
-        settingsPanel.SetActive(false);
-        mainMenuPanel.SetActive(true);
-        gameTitle.SetActive(true);
-    }
-
     public void OnBackButtonClicked()
     {
         trackSelectionPanel.SetActive(false);
@@ -186,10 +248,7 @@ public class MainMenu : MonoBehaviour
         audioSource.Stop();
     }
 
-    public void OnExitButtonClicked()
-    {
-        confirmationPanel.SetActive(true);
-    }
+    public void OnExitButtonClicked() { confirmationPanel.SetActive(true); }
 
     public void OnConfirmExitClicked()
     {
@@ -200,10 +259,7 @@ public class MainMenu : MonoBehaviour
 #endif
     }
 
-    public void OnCancelExitClicked()
-    {
-        confirmationPanel.SetActive(false);
-    }
+    public void OnCancelExitClicked() { confirmationPanel.SetActive(false); }
 
     private void LoadSettings()
     {

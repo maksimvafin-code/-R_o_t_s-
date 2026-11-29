@@ -705,6 +705,7 @@ MonoBehaviour:
   deleteButton: {fileID: 2205765917920551508}
   normalColor: {r: 0.1, g: 0.1, b: 0.1, a: 0.8}
   selectedColor: {r: 0.2, g: 0.4, b: 0.8, a: 1}
+  backgroundImage: {fileID: 8852717073781095160}
 --- !u!114 &2750835448370723148
 MonoBehaviour:
   m_ObjectHideFlags: 0

@@ -54,6 +54,7 @@
   </ItemGroup>
   <ItemGroup>
     <Compile Include="Assets\added by template\TutorialInfo\Readme.cs" />
+    <Compile Include="Assets\Script\KeybindUI.cs" />
     <Compile Include="Assets\added by template\TextMesh Pro\Examples &amp; Extras\Scripts\VertexColorCycler.cs" />
     <Compile Include="Assets\added by template\TextMesh Pro\Examples &amp; Extras\Scripts\TMP_TextSelector_B.cs" />
     <Compile Include="Assets\added by template\TextMesh Pro\Examples &amp; Extras\Scripts\VertexShakeB.cs" />
