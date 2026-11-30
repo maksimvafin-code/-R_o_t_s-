@@ -6,14 +6,12 @@ using UnityEngine.UI;
 
 public class KeybindUI : MonoBehaviour
 {
-    public int laneIndex; // Номер дорожки (0, 1, 2, 3, 4)
-    public TextMeshProUGUI keyText; // Текст на кнопке (например, "D")
-
+    public int laneIndex;
+    public TextMeshProUGUI keyText;
     private bool isWaitingForInput = false;
 
     void Start()
     {
-        // Загружаем сохраненную клавишу (по умолчанию D, F, J, K, L)
         string defaultKey = GetDefaultKey(laneIndex);
         string savedKey = PlayerPrefs.GetString($"LaneKey_{laneIndex}", defaultKey);
         keyText.text = savedKey;
@@ -23,28 +21,32 @@ public class KeybindUI : MonoBehaviour
     {
         if (isWaitingForInput) return;
         isWaitingForInput = true;
-        keyText.text = "press the key";
+        keyText.text = "...";
     }
 
     void Update()
     {
-        if (isWaitingForInput)
+        if (isWaitingForInput && Keyboard.current != null && Keyboard.current.anyKey.wasPressedThisFrame)
         {
-            // Используем новую систему ввода Unity для проверки любой нажатой клавиши
-            if (Keyboard.current != null && Keyboard.current.anyKey.wasPressedThisFrame)
+            foreach (KeyControl key in Keyboard.current.allKeys)
             {
-                foreach (KeyControl key in Keyboard.current.allKeys)
+                if (key.wasPressedThisFrame)
                 {
-                    if (key.wasPressedThisFrame)
+                    // Игнорируем модификаторы (Shift, Ctrl, Alt, CapsLock и т.д.)
+                    if (key.keyCode == Key.LeftShift || key.keyCode == Key.RightShift ||
+                        key.keyCode == Key.LeftCtrl || key.keyCode == Key.RightCtrl ||
+                        key.keyCode == Key.LeftAlt || key.keyCode == Key.RightAlt ||
+                        key.keyCode == Key.CapsLock)
                     {
-                        // Сохраняем клавишу
-                        PlayerPrefs.SetString($"LaneKey_{laneIndex}", key.displayName);
-                        PlayerPrefs.Save();
-
-                        keyText.text = key.displayName;
-                        isWaitingForInput = false;
-                        break;
+                        continue; // Пропускаем эту клавишу и ждем следующую
                     }
+
+                    // Сохраняем физическое имя клавиши (не зависит от языка)
+                    PlayerPrefs.SetString($"LaneKey_{laneIndex}", key.name);
+                    PlayerPrefs.Save();
+                    keyText.text = key.name; // Показываем игроку (например, "D" или "Space")
+                    isWaitingForInput = false;
+                    break;
                 }
             }
         }
@@ -59,7 +61,7 @@ public class KeybindUI : MonoBehaviour
             case 2: return "J";
             case 3: return "K";
             case 4: return "L";
-            default: return "?";
+            default: return "D";
         }
     }
 }

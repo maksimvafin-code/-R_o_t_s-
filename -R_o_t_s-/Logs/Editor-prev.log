@@ -1,33 +1,33 @@
-VBCSCompilerPreWarmer: watching VBCSCompiler (PID 9960)
-VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 24444)
-VBCSCompiler prewarm took 174.67 ms
+VBCSCompilerPreWarmer: watching VBCSCompiler (PID 10032)
+VBCSCompilerPreWarmer: pre-warm launched (dotnet PID 9884)
+VBCSCompiler prewarm took 79.45 ms
 [Licensing::Module] Trying to connect to existing licensing client channel...
 Built from '6000.6/staging' branch; Version is '6000.6.7f1 (b22767f04f04) revision 11675495'; Using compiler version '194234433'; Build Type 'Release'
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Antal" at "2026-11-29T08:44:57.5904088Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Antal" at "2026-11-29T12:35:23.6048254Z"
 OS: 'Windows 11  (10.0.26100) Professional' Language: 'ru' Physical Memory: 32609 MB
 BatchMode: 0, IsHumanControllingUs: 1, StartBugReporterOnCrash: 1, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-11-29T08:44:57Z
-[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 21136, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+Date: 2026-11-29T12:35:23Z
+[Licensing::Client] Code 10 while verifying Licensing Client signature (process Id: 4140, path: "C:/Program Files/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
 [Licensing::Module] LicensingClient has failed validation; ignoring
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.18.3+d7ffd15
-  Session Id:              024aac3d8a3f493897b35f54dd6ff47e
-  Correlation Id:          f4d330428ec4df8cea20ca219d6b173b
-  External correlation Id: 4810498085009834037
+  Session Id:              b3ed057e00b640409cd8cf18eeb25b92
+  Correlation Id:          bb264282e1ea4e79604420d8552b482d
+  External correlation Id: 2472569282960856358
   Machine Id:              e9ih69JPelM4n6hd6phMSfALg4w=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Antal" (connect: 0.00s, validation: 0.00s, handshake: 0.07s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Antal-notifications" at "2026-11-29T08:44:57.6610885Z"
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Antal" (connect: 0.00s, validation: 0.00s, handshake: 0.08s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-Antal-notifications" at "2026-11-29T12:35:23.684722Z"
 [Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated the access token e4Rj7Bryio...
+[Licensing::Module] Successfully updated the access token b9_tMLcLnH...
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: 9072467147606-UnityPersXXXX
   Product: Unity Personal
   Type: Assigned
   Expiration: Unlimited
-[Licensing::Client] Successfully updated license, isAsync: True, time: 0.02
+[Licensing::Client] Successfully updated license, isAsync: True, time: 0.01
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] Licensing Background thread has ended after 0.11s
 
@@ -43,9 +43,9 @@ production
 -licensingIpc
 LicenseClient-Antal
 -hubSessionId
-e657f9eb-d435-49d1-a9af-ee0f476df4e4
+e56349fa-0cac-4b49-a49c-572cf542ccc7
 -accessToken
-e4Rj7BryioFLXz4JdgtOcBzEY8IY2MQ3NppcbrHOZrQ008f
+b9_tMLcLnHtfyBgxsXkRLSD0kbxxSaO_0cy-H2Y503Y008f
 Successfully changed project path to: D:\-R_o_t_s-
 D:/-R_o_t_s-
 [UnityMemory] Configuration Parameters - Can be set up in boot.config
@@ -85,16 +85,16 @@ D:/-R_o_t_s-
     "memorysetup-job-temp-allocator-block-size=2097152"
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
-Player connection [7400]  Target information:
+Player connection [7408]  Target information:
 
-Player connection [7400]  * "[IP] 192.168.0.10 [Port] 55504 [Flags] 2 [Guid] 4205979021 [EditorId] 4205979021 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-E60FNFB) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [7408]  * "[IP] 192.168.0.10 [Port] 55504 [Flags] 2 [Guid] 748626947 [EditorId] 748626947 [Version] 1048832 [Id] WindowsEditor(7,DESKTOP-E60FNFB) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [7400] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [7400] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [7408] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [7408] Host joined alternative multi-casting on [225.0.0.222:34997]...
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
 [Physics::Module] Id: 0xdecafbad
-[Package Manager] Connected to IPC stream "Upm-22080" after 0.2 seconds.
+[Package Manager] Connected to IPC stream "Upm-6132" after 0.2 seconds.
 [Licensing::Client] Successfully resolved entitlement details
 Library Redirect Path: Library/
 Initialising UDS system complete:
@@ -107,7 +107,7 @@ Initialising UDS system complete:
   - Service connected: false
 Launching Unity Data Store - C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Tools/Unity.DataStore.exe 
 Unity Data Store artifact dir = Library/DataStore, working dir = D:/-R_o_t_s-Unity Data Store running and initialised
-Refreshing native plugins compatible for Editor in 52.99 ms, found 0 plugins.
+Refreshing native plugins compatible for Editor in 32.65 ms, found 0 plugins.
 [Physics::Module] Selected backend (deferred post-plugins).
 [Physics::Module] Name: PhysX
 [Physics::Module] Id: 0xf2b8ea05
@@ -139,42 +139,44 @@ Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/Managed
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/BCLExtensions/runtime/netstandard2.1'
 Mono path[2] = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56080
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56132
 CodeReloadManager initialized
 ImportWorker Server TCP listen port: 0
 AcceleratorClientConnectionCallback - disconnected - :0
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
+Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
 [Licensing::Client] Successfully resolved entitlement details
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/PlaybackEngines/MetroSupport/UnityEditor.UWP.Extensions.dll
 [Licensing::Client] Successfully resolved entitlement details
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.6.7f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
-Registered in 0.639905 seconds.
+Registered in 0.644689 seconds.
 Native extension for Android target not found
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
 Package Manager log level set to [2]
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  2.522 seconds
-Domain Reload Profiling: 5450ms
-	BeginReloadAssembly (342ms)
-		CreateAndSetChildDomain (25ms)
-	RebuildCommonClasses (7ms)
-	RebuildNativeTypeToScriptingClass (188ms)
-	initialDomainReloadingComplete (843ms)
-	LoadAllAssembliesAndSetupDomain (1545ms)
-		LoadAssemblies (326ms)
-		TypeCache.Refresh (1406ms)
-			TypeCache.ScanAssembly (1166ms)
+- Finished resetting the current domain, in  2.369 seconds
+Domain Reload Profiling: 5451ms
+	BeginReloadAssembly (372ms)
+		CreateAndSetChildDomain (24ms)
+	RebuildCommonClasses (8ms)
+	RebuildNativeTypeToScriptingClass (189ms)
+	initialDomainReloadingComplete (859ms)
+	LoadAllAssembliesAndSetupDomain (1653ms)
+		LoadAssemblies (361ms)
+		TypeCache.Refresh (1525ms)
+			TypeCache.ScanAssembly (1293ms)
 		AnalyzeDomain (1ms)
-	FinalizeReload (2524ms)
+	FinalizeReload (2370ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (96ms)
-			BeforeProcessingInitializeOnLoad (181ms)
-			ProcessInitializeOnLoadAttributes (175ms)
-			ProcessInitializeOnLoadMethodAttributes (1262ms)
+			InitializePlatformSupportModulesInManaged (102ms)
+			BeforeProcessingInitializeOnLoad (193ms)
+			ProcessInitializeOnLoadAttributes (110ms)
+			ProcessInitializeOnLoadMethodAttributes (1203ms)
 [Licensing::Client] Successfully resolved entitlement details
 Application.AssetDatabase Initial Refresh Start
 [Package Manager] Restoring resolved packages state from cache
@@ -246,91 +248,91 @@ warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
       Assembly system.runtime.interopservices.windowsruntime has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\Facades\System.Runtime.InteropServices.WindowsRuntime.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Data\NetStandard\Extensions\2.0.0\System.Runtime.InteropServices.WindowsRuntime.dll"
 warn: Unity.ILPP.Runner.PostProcessingAssemblyLoadContext[0]
       Assembly system.componentmodel.composition has duplicate hint path. Ignoring "C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Data\UnityReferenceAssemblies\unity-4.8-api\System.ComponentModel.Composition.dll" in favor of "C:\Program Files\Unity\Hub\Editor\6000.6.7f1\Editor\Data\NetStandard\compat\2.1.0\shims\netfx\System.ComponentModel.Composition.dll"
-ExitCode: 0 Duration: 0s805ms
-[635/804    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
-*** Tundra build success (0.45 seconds), 1 items updated, 804 evaluated
-AssetDatabase: script compilation time: 1.561612s
+ExitCode: 0 Duration: 0s586ms
+[636/805    0s] ILPP-Configuration Library/ilpp-configuration.nevergeneratedoutput
+*** Tundra build success (0.52 seconds), 1 items updated, 805 evaluated
+AssetDatabase: script compilation time: 1.303730s
 Begin MonoManager ReloadAssembly
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
 'Packages/com.unity.render-pipelines.core/Editor/Deprecated.cs' contains partial class of Unity.Object, exactly 1 of the partial classes needs to be in a file with the same filename. This is to know the one that can be referenced from ie. GameObjects
-Refreshing native plugins compatible for Editor in 144.13 ms, found 3 plugins.
+Refreshing native plugins compatible for Editor in 62.20 ms, found 3 plugins.
 Native extension for Android target not found
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
 ScheduleIndexationOnStartup MainProcess:True IndexOnStartup:True
 Scripting: successfully reloaded assembly
-- Finished resetting the current domain, in  2.859 seconds
-Domain Reload Profiling: 6143ms
-	BeginReloadAssembly (380ms)
-		DisableScriptedObjects (59ms)
-		CreateAndSetChildDomain (151ms)
-	RebuildCommonClasses (10ms)
-	RebuildNativeTypeToScriptingClass (14ms)
-	initialDomainReloadingComplete (51ms)
-	LoadAllAssembliesAndSetupDomain (2828ms)
-		LoadAssemblies (2026ms)
-		TypeCache.Refresh (694ms)
-			TypeCache.ScanAssembly (415ms)
-		AnalyzeDomain (47ms)
-			BuildScriptInfoCaches (43ms)
+- Finished resetting the current domain, in  3.522 seconds
+Domain Reload Profiling: 6752ms
+	BeginReloadAssembly (418ms)
+		DisableScriptedObjects (74ms)
+		CreateAndSetChildDomain (155ms)
+	RebuildCommonClasses (9ms)
+	RebuildNativeTypeToScriptingClass (16ms)
+	initialDomainReloadingComplete (59ms)
+	LoadAllAssembliesAndSetupDomain (2727ms)
+		LoadAssemblies (1882ms)
+		TypeCache.Refresh (758ms)
+			TypeCache.ScanAssembly (480ms)
+		AnalyzeDomain (53ms)
+			BuildScriptInfoCaches (47ms)
 			ResolveRequiredComponents (3ms)
-	FinalizeReload (2860ms)
+	FinalizeReload (3523ms)
 		SetupLoadedEditorAssemblies (0ms)
-			InitializePlatformSupportModulesInManaged (11ms)
-			BeforeProcessingInitializeOnLoad (97ms)
-			ProcessInitializeOnLoadAttributes (1039ms)
-			ProcessInitializeOnLoadMethodAttributes (76ms)
-			AfterProcessingInitializeOnLoad (4ms)
-		AwakeInstancesAfterBackupRestoration (112ms)
+			InitializePlatformSupportModulesInManaged (17ms)
+			BeforeProcessingInitializeOnLoad (535ms)
+			ProcessInitializeOnLoadAttributes (1095ms)
+			ProcessInitializeOnLoadMethodAttributes (410ms)
+			AfterProcessingInitializeOnLoad (3ms)
+		AwakeInstancesAfterBackupRestoration (118ms)
 Starting new worker id: 0 with log in D:/-R_o_t_s-/Logs/AssetImportWorkerHW0.log
 
-Asset Pipeline Refresh (id=6c5ebfcb76f3d884498a96e005a97f4d): Total: 16.901 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+Asset Pipeline Refresh (id=07d2ef973c67d23408315bc21285eb91): Total: 12.804 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
 	(Values over 0.05ms)
 	Summary:
 		Imports: total=0 (actual=0, local cache=0, cache server=0)
-		Asset DB Process Time: managed=0 ms, native=11890 ms
-		Asset DB Callback time: managed=35 ms, native=49 ms
-		Scripting: domain reloads=1, domain reload time=3326 ms, compile time=1564 ms, other=35 ms
+		Asset DB Process Time: managed=0 ms, native=8100 ms
+		Asset DB Callback time: managed=35 ms, native=45 ms
+		Scripting: domain reloads=1, domain reload time=3277 ms, compile time=1305 ms, other=40 ms
 		Project Asset Count: scripts=1104, non-scripts=2222
 		Asset File Changes: new=0, changed=0, moved=0, deleted=0
 		Scan Filter Count: 0
-	InvokePackagesCallback: 51.007ms
-	ApplyChangesToAssetFolders: 0.642ms
-	Scan: 2977.951ms
-	Collect global state as custom dependencies: 89.904ms
-	CategorizeScriptCompilationAssets: 1389.272ms
-	ProcessAssetsWithTransientArtifactChanges: 59.645ms
-	CategorizeAssets: 48.804ms
-	CompileScripts: 1563.538ms
-	ImportOutOfDateAssets: 3050.327ms (3040.844ms without children)
-		UnloadImportedAssets: 0.909ms
-		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.600ms
-		ImportSchedulerStart: 7.934ms
-	PostProcessAllAssets: 35.396ms
-		MonoPostProcessAllAssets: 35.295ms
-			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 14.634ms
-			SyncVS.PostprocessSyncProject 3.618ms
-			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.767ms
-			SpeedTree9Postprocessor.OnPostprocessAllAssets 1.714ms
-			EditModeScopePostprocessor.OnPostprocessAllAssets 0.805ms
-			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.698ms
-			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.556ms
-			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.256ms
-			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.229ms
-			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.183ms
-			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.144ms
-			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.141ms
-	UnloadStreamsBegin: 1.897ms
-	PersistCurrentRevisions: 0.138ms
-	GenerateScriptTypeHashes: 1.507ms
-	GenerateScriptTypeSerializationHashes: 3.220ms
-	Untracked: 7602.428ms
+	InvokePackagesCallback: 46.716ms
+	ApplyChangesToAssetFolders: 0.698ms
+	Scan: 67.930ms
+	Collect global state as custom dependencies: 33.576ms
+	CategorizeScriptCompilationAssets: 729.261ms
+	ProcessAssetsWithTransientArtifactChanges: 85.246ms
+	CategorizeAssets: 42.381ms
+	CompileScripts: 1305.452ms
+	ImportOutOfDateAssets: 3605.273ms (3594.957ms without children)
+		UnloadImportedAssets: 1.909ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.537ms
+		ImportSchedulerStart: 7.832ms
+	PostProcessAllAssets: 35.406ms
+		MonoPostProcessAllAssets: 35.305ms
+			UniversalRenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 14.847ms
+			SyncVS.PostprocessSyncProject 3.636ms
+			SpeedTree9Postprocessor.OnPostprocessAllAssets 2.023ms
+			WindowAssetPostprocessingWatcher.OnPostprocessAllAssets 1.600ms
+			EditModeScopePostprocessor.OnPostprocessAllAssets 0.780ms
+			ShaderReflectionAssetPostProcessor.OnPostprocessAllAssets 0.654ms
+			RenderPipelineGlobalSettingsPostprocessor.OnPostprocessAllAssets 0.591ms
+			InputActionAssetPostprocessor.OnPostprocessAllAssets 0.361ms
+			ReferencedClipsPostProcessor.OnPostprocessAllAssets 0.264ms
+			TerrainToolbarOverlayPostProcessor.OnPostprocessAllAssets 0.259ms
+			ProjectSettingsPostprocessor.OnPostprocessAllAssets 0.210ms
+			AssetDatabaseCallbacks.OnPostprocessAllAssets 0.153ms
+	UnloadStreamsBegin: 2.006ms
+	PersistCurrentRevisions: 0.168ms
+	GenerateScriptTypeHashes: 1.582ms
+	GenerateScriptTypeSerializationHashes: 3.705ms
+	Untracked: 6817.988ms
 
 Application.AssetDatabase Initial Refresh End
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
-Scanning for USB devices : 4.710ms
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.05 seconds
+Scanning for USB devices : 4.131ms
 Initializing Unity extensions:
-Worker ready: AssetImportWorkerHW0 0
 [MODES] ModeService[none].Initialize
 [MODES] ModeService[none].LoadModes
 [MODES] Loading mode Default (0) for mode-current-id--R_o_t_s-
@@ -374,68 +376,91 @@ GetVirtualKey: Could not map char: a (97) to any virtual key
 GetVirtualKey: Could not map char: a (97) to any virtual key
 GetVirtualKey: Could not map char: c (99) to any virtual key
 GetVirtualKey: Could not map char: u (117) to any virtual key
-Unloading 71 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 70 Unused Serialized files (Serialized files now loaded: 0)
 Loaded scene 'Assets/Scenes/SampleScene.unity'
-	Deserialize:            173.131 ms
-	Integration:            158.881 ms
-	Integration of assets:  9.645 ms
-	Thread Wait Time:       0.216 ms
-	Total Operation Time:   341.872 ms
-Unloading 4720 unused Assets / (11.6 MB). Loaded Objects now: 5998.
-Memory consumption went from 402.5 MB to 390.9 MB.
-Total: 9.779300 ms (FindLiveObjects: 0.579500 ms CreateObjectMapping: 0.236900 ms MarkObjects: 5.700100 ms  DeleteObjects: 3.063200 ms)
+	Deserialize:            62.034 ms
+	Integration:            73.599 ms
+	Integration of assets:  4.457 ms
+	Thread Wait Time:       0.002 ms
+	Total Operation Time:   140.092 ms
+Unloading 4721 unused Assets / (12.3 MB). Loaded Objects now: 6132.
+Memory consumption went from 433.8 MB to 421.5 MB.
+Total: 10.694700 ms (FindLiveObjects: 0.563900 ms CreateObjectMapping: 0.234400 ms MarkObjects: 5.599100 ms  DeleteObjects: 3.822400 ms)
 
 [LAYOUT] About to load UserSettings\Layouts\default-6000.dwlt, keepMainWindow=False
+Worker ready: AssetImportWorkerHW0 0
 [LAYOUT] About to save layout D:\-R_o_t_s-\UserSettings\Layouts\default-6000.dwlt
 [LAYOUT] About to save layout C:/Users/Antal/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
 [MODES] ModeService[default].InitializeCurrentMode
 [MODES] ModeService[default].RaiseModeChanged(default, default)
 <RI> Initializing input.
 Using Windows.Gaming.Input
-[Project] Loading completed in 35.356 seconds
-	Project init time: 				33.303 seconds
+[Project] Loading completed in 23.814 seconds
+	Project init time: 				22.219 seconds
 		Template init time: 		0.000 seconds
-		Package Manager init time: 		0.222 seconds
-		Asset Database init time: 		1.361 seconds
-		Global illumination init time: 	0.012 seconds
-		Assemblies load time: 			6.352 seconds
-		Unity extensions init time: 	0.021 seconds
-		Asset Database refresh time: 	16.902 seconds
-	Scene opening time: 			1.565 seconds
-##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1795941932756,"processId":22080,"projectLoad":35.356073200000004,"projectInit":33.3027402,"templateInit":0.0,"packageManagerInit":0.222356,"assetDatabaseInit":1.3611871,"globalIlluminationInit":0.0122155,"assembliesLoad":6.3518631,"unityExtensionsInit":0.0205707,"assetDatabaseRefresh":16.9015348,"sceneOpening":1.5654233}
-##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1795941932757,"processId":22080,"editorVersion":"6000.6.7f1 (b22767f04f04)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
-Created GICache directory at C:/Users/Antal/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.022s, timestamps: [36.760 - 36.782]
+		Package Manager init time: 		0.212 seconds
+		Asset Database init time: 		0.562 seconds
+		Global illumination init time: 	0.013 seconds
+		Assemblies load time: 			5.547 seconds
+		Unity extensions init time: 	0.020 seconds
+		Asset Database refresh time: 	12.805 seconds
+	Scene opening time: 			1.189 seconds
+##utp:{"type":"ProjectInfo","version":2,"phase":"Immediate","time":1795955747270,"processId":6132,"projectLoad":23.814436500000003,"projectInit":22.2190908,"templateInit":0.0,"packageManagerInit":0.2121741,"assetDatabaseInit":0.5616362,"globalIlluminationInit":0.0126965,"assembliesLoad":5.5473736,"unityExtensionsInit":0.0196461,"assetDatabaseRefresh":12.8045622,"sceneOpening":1.1894119}
+##utp:{"type":"EditorInfo","version":2,"phase":"Immediate","time":1795955747270,"processId":6132,"editorVersion":"6000.6.7f1 (b22767f04f04)","branch":"6000.6/staging","buildType":"Release","platform":"Windows"}
+Created GICache directory at C:/Users/Antal/AppData/LocalLow/Unity/Caches/GiCache. Took: 0.016s, timestamps: [25.104 - 25.120]
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Client] Successfully updated the access token
-[Licensing::Module] Successfully updated access token: "e4Rj7Bry"... (expires: 2026-11-29T10:39:58Z)
+[Licensing::Module] Successfully updated access token: "b9_tMLcL"... (expires: 2026-11-29T12:39:41Z)
 [Licensing::Client] Successfully resolved entitlement details
-Android Extension - Scanning For ADB Devices 2304 ms
-Android Extension - Scanning For ADB Devices 170 ms
+Android Extension - Scanning For ADB Devices 2234 ms
+Android Extension - Scanning For ADB Devices 143 ms
 UPID Received '55c416a6-3b2e-48b0-a4fa-d7f9c3d99d13'.
 Attempted to call .Dispose on an already disposed CancellationTokenSource
-Android Extension - Scanning For ADB Devices 149 ms
+Android Extension - Scanning For ADB Devices 141 ms
 [Licensing::Client] Successfully resolved entitlement details
-Android Extension - Scanning For ADB Devices 153 ms
-Asset Pipeline Refresh (id=0d6d9ce9e45c61e42a0478eff1c9ae6d): Total: 0.074 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
+Android Extension - Scanning For ADB Devices 158 ms
+TrimDiskCacheJob: Current cache size 0mb
+Scanning for USB devices : 4.546ms
+Scanning for USB devices : 4.358ms
+Scanning for USB devices : 4.141ms
+Attempted to call .Dispose on an already disposed CancellationTokenSource
+Android Extension - Scanning For ADB Devices 167 ms
+Scanning for USB devices : 5.156ms
+Scanning for USB devices : 3.933ms
+Scanning for USB devices : 5.647ms
+Scanning for USB devices : 4.116ms
+Scanning for USB devices : 5.458ms
+Scanning for USB devices : 4.167ms
+Scanning for USB devices : 5.538ms
+Scanning for USB devices : 5.587ms
+Scanning for USB devices : 5.678ms
+Scanning for USB devices : 3.817ms
+Scanning for USB devices : 4.132ms
+Scanning for USB devices : 4.042ms
+Scanning for USB devices : 3.880ms
+Scanning for USB devices : 5.248ms
+Android Extension - Scanning For ADB Devices 160 ms
+Attempted to call .Dispose on an already disposed CancellationTokenSource
+Android Extension - Scanning For ADB Devices 143 ms
+Android Extension - Scanning For ADB Devices 143 ms
+Asset Pipeline Refresh (id=3065a39f5c1b33242be381ef8e019f13): Total: 0.073 seconds - Initiated by RefreshV2(AllowForceSynchronousImport)
 Start Indexing on Editor startup
 [Indexing] Starting Initial Indexing for Assets
+Starting new worker id: 1 with log in D:/-R_o_t_s-/Logs/AssetImportWorkerHW1.log
+[Worker0] Imported GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: 'd471d765a3c1ed438f81a00abccda4b6') in 0.1001373 seconds
+[Worker0] Imported GUID: 26ecb9db9d6405248a1fb35d5d574fe3 - Path: Assets/Script/KeybindUI.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '75633e888b88acc10b382b86b3476729') in 0.0383914 seconds
+[Worker0] Imported GUID: eae142223c1eb3846a80d449f3762ad9 - Path: Assets/Script/TrackItemUI.cs - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '0d8096ff2deb64a3c98025d7ce84c03d') in 0.0146338 seconds
+[Worker0] Imported GUID: 2e498d1c8094910479dc3e1b768306a4 - Path: Assets/added by template/TextMesh Pro/Resources/Fonts & Materials/LiberationSans SDF - Fallback.asset - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '662c8b3d67f37580bdf0f246d5440294') in 0.0695558 seconds
+[Worker0] Imported GUID: ac664730ab294e04e8ca0394762cd9a1 - Path: Assets/TrackCardPrefab.prefab - Importer: ScriptedImporter/UnityEditor.QuickSearchModule:UnityEditor.Search:ASIAI0B -> (ImportResultId: '18c8ffc80558125a3ca6104166700919') in 0.0827114 seconds
 Entering Playmode with Reload Domain disabled.
 If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
 Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            3.924 ms
-	Integration:            51.705 ms
-	Integration of assets:  0.002 ms
-	Thread Wait Time:       0.009 ms
-	Total Operation Time:   55.640 ms
-NullReferenceException: Object reference not set to an instance of an object
-  at TrackItemUI.Setup (System.String path, MainMenu menu) [0x00030] in D:\-R_o_t_s-\Assets\Script\TrackItemUI.cs:32 
-  at MainMenu.RefreshTrackList () [0x0007a] in D:\-R_o_t_s-\Assets\Script\MainMenu.cs:127 
-  at MainMenu.Start () [0x00068] in D:\-R_o_t_s-\Assets\Script\MainMenu.cs:48 
-UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
-
-(Filename: Assets/Script/TrackItemUI.cs Line: 32)
-
-TrimDiskCacheJob: Current cache size 0mb
+	Deserialize:            4.771 ms
+	Integration:            61.992 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       0.011 ms
+	Total Operation Time:   66.777 ms
+Worker ready: AssetImportWorkerHW1 1
 The character with Unicode value \u30E4 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [TrackNameText].
 UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
 UnityEngine.StackTraceUtility:ExtractStackTrace ()
@@ -588,33 +613,177 @@ UnityEngine.UI.ScrollRect:LateUpdate () (at ./Library/PackageCache/com.unity.ugu
 
 (Filename: ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs Line: 1980)
 
-Unloading 10 Unused Serialized files (Serialized files now loaded: 0)
+Unloading 12 Unused Serialized files (Serialized files now loaded: 0)
 Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            3.575 ms
-	Integration:            13.978 ms
-	Integration of assets:  0.002 ms
-	Thread Wait Time:       0.063 ms
-	Total Operation Time:   17.618 ms
-Unloading 66 unused Assets / (17.0 MB). Loaded Objects now: 7087.
-Memory consumption went from 0.58 GB to 0.57 GB.
-Total: 15.510800 ms (FindLiveObjects: 0.502200 ms CreateObjectMapping: 0.178600 ms MarkObjects: 11.987900 ms  DeleteObjects: 2.651700 ms)
+	Deserialize:            4.527 ms
+	Integration:            13.844 ms
+	Integration of assets:  0.003 ms
+	Thread Wait Time:       0.057 ms
+	Total Operation Time:   18.431 ms
+Unloading 66 unused Assets / (16.9 MB). Loaded Objects now: 7237.
+Memory consumption went from 0.62 GB to 0.61 GB.
+Total: 17.032500 ms (FindLiveObjects: 0.500300 ms CreateObjectMapping: 0.134100 ms MarkObjects: 13.218600 ms  DeleteObjects: 2.965700 ms)
 
 [Licensing::Client] Successfully resolved entitlement details
 Entering Playmode with Reload Domain disabled.
 If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
 Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            1.735 ms
-	Integration:            13.888 ms
+	Deserialize:            2.445 ms
+	Integration:            14.327 ms
 	Integration of assets:  0.001 ms
-	Thread Wait Time:       0.011 ms
-	Total Operation Time:   15.635 ms
-NullReferenceException: Object reference not set to an instance of an object
-  at TrackItemUI.Setup (System.String path, MainMenu menu) [0x00030] in D:\-R_o_t_s-\Assets\Script\TrackItemUI.cs:32 
-  at MainMenu.RefreshTrackList () [0x0007a] in D:\-R_o_t_s-\Assets\Script\MainMenu.cs:127 
-  at MainMenu.Start () [0x00068] in D:\-R_o_t_s-\Assets\Script\MainMenu.cs:48 
-UnityEngine.StackTraceUtility:ExtractStringFromExceptionInternal(Object, String&, String&)
+	Thread Wait Time:       0.008 ms
+	Total Operation Time:   16.782 ms
+The character with Unicode value \u30E4 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [TrackNameText].
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+TMPro.TextMeshProUGUI:SetArraySizes (TMPro.TMP_Text/TextProcessingElement[]) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:1980)
+TMPro.TMP_Text:ParseInputText () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TMP_Text.cs:2157)
+TMPro.TextMeshProUGUI:OnPreRenderCanvas () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:2470)
+TMPro.TextMeshProUGUI:Rebuild (UnityEngine.UI.CanvasUpdate) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:226)
+UnityEngine.UI.CanvasUpdateRegistry:PerformUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/CanvasUpdateRegistry.cs:226)
+UnityEngine.Canvas:SendWillRenderCanvases ()
+UnityEngine.Canvas:ForceUpdateCanvases ()
+UnityEngine.UI.ScrollRect:EnsureLayoutHasRebuilt () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:637)
+UnityEngine.UI.ScrollRect:LateUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:835)
 
-(Filename: Assets/Script/TrackItemUI.cs Line: 32)
+(Filename: ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs Line: 1980)
+
+The character with Unicode value \u30E9 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [TrackNameText].
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+TMPro.TextMeshProUGUI:SetArraySizes (TMPro.TMP_Text/TextProcessingElement[]) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:1980)
+TMPro.TMP_Text:ParseInputText () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TMP_Text.cs:2157)
+TMPro.TextMeshProUGUI:OnPreRenderCanvas () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:2470)
+TMPro.TextMeshProUGUI:Rebuild (UnityEngine.UI.CanvasUpdate) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:226)
+UnityEngine.UI.CanvasUpdateRegistry:PerformUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/CanvasUpdateRegistry.cs:226)
+UnityEngine.Canvas:SendWillRenderCanvases ()
+UnityEngine.Canvas:ForceUpdateCanvases ()
+UnityEngine.UI.ScrollRect:EnsureLayoutHasRebuilt () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:637)
+UnityEngine.UI.ScrollRect:LateUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:835)
+
+(Filename: ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs Line: 1980)
+
+The character with Unicode value \u30E9 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [TrackNameText].
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+TMPro.TextMeshProUGUI:SetArraySizes (TMPro.TMP_Text/TextProcessingElement[]) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:1980)
+TMPro.TMP_Text:ParseInputText () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TMP_Text.cs:2157)
+TMPro.TextMeshProUGUI:OnPreRenderCanvas () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:2470)
+TMPro.TextMeshProUGUI:Rebuild (UnityEngine.UI.CanvasUpdate) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:226)
+UnityEngine.UI.CanvasUpdateRegistry:PerformUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/CanvasUpdateRegistry.cs:226)
+UnityEngine.Canvas:SendWillRenderCanvases ()
+UnityEngine.Canvas:ForceUpdateCanvases ()
+UnityEngine.UI.ScrollRect:EnsureLayoutHasRebuilt () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:637)
+UnityEngine.UI.ScrollRect:LateUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:835)
+
+(Filename: ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs Line: 1980)
+
+The character with Unicode value \u30E9 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [TrackNameText].
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+TMPro.TextMeshProUGUI:SetArraySizes (TMPro.TMP_Text/TextProcessingElement[]) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:1980)
+TMPro.TMP_Text:ParseInputText () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TMP_Text.cs:2157)
+TMPro.TextMeshProUGUI:OnPreRenderCanvas () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:2470)
+TMPro.TextMeshProUGUI:Rebuild (UnityEngine.UI.CanvasUpdate) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:226)
+UnityEngine.UI.CanvasUpdateRegistry:PerformUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/CanvasUpdateRegistry.cs:226)
+UnityEngine.Canvas:SendWillRenderCanvases ()
+UnityEngine.Canvas:ForceUpdateCanvases ()
+UnityEngine.UI.ScrollRect:EnsureLayoutHasRebuilt () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:637)
+UnityEngine.UI.ScrollRect:LateUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:835)
+
+(Filename: ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs Line: 1980)
+
+The character with Unicode value \u91CD was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [TrackNameText].
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+TMPro.TextMeshProUGUI:SetArraySizes (TMPro.TMP_Text/TextProcessingElement[]) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:1980)
+TMPro.TMP_Text:ParseInputText () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TMP_Text.cs:2157)
+TMPro.TextMeshProUGUI:OnPreRenderCanvas () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:2470)
+TMPro.TextMeshProUGUI:Rebuild (UnityEngine.UI.CanvasUpdate) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:226)
+UnityEngine.UI.CanvasUpdateRegistry:PerformUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/CanvasUpdateRegistry.cs:226)
+UnityEngine.Canvas:SendWillRenderCanvases ()
+UnityEngine.Canvas:ForceUpdateCanvases ()
+UnityEngine.UI.ScrollRect:EnsureLayoutHasRebuilt () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:637)
+UnityEngine.UI.ScrollRect:LateUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:835)
+
+(Filename: ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs Line: 1980)
+
+The character with Unicode value \u97F3 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [TrackNameText].
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+TMPro.TextMeshProUGUI:SetArraySizes (TMPro.TMP_Text/TextProcessingElement[]) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:1980)
+TMPro.TMP_Text:ParseInputText () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TMP_Text.cs:2157)
+TMPro.TextMeshProUGUI:OnPreRenderCanvas () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:2470)
+TMPro.TextMeshProUGUI:Rebuild (UnityEngine.UI.CanvasUpdate) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:226)
+UnityEngine.UI.CanvasUpdateRegistry:PerformUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/CanvasUpdateRegistry.cs:226)
+UnityEngine.Canvas:SendWillRenderCanvases ()
+UnityEngine.Canvas:ForceUpdateCanvases ()
+UnityEngine.UI.ScrollRect:EnsureLayoutHasRebuilt () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:637)
+UnityEngine.UI.ScrollRect:LateUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:835)
+
+(Filename: ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs Line: 1980)
+
+The character with Unicode value \u30C6 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [TrackNameText].
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+TMPro.TextMeshProUGUI:SetArraySizes (TMPro.TMP_Text/TextProcessingElement[]) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:1980)
+TMPro.TMP_Text:ParseInputText () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TMP_Text.cs:2157)
+TMPro.TextMeshProUGUI:OnPreRenderCanvas () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:2470)
+TMPro.TextMeshProUGUI:Rebuild (UnityEngine.UI.CanvasUpdate) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:226)
+UnityEngine.UI.CanvasUpdateRegistry:PerformUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/CanvasUpdateRegistry.cs:226)
+UnityEngine.Canvas:SendWillRenderCanvases ()
+UnityEngine.Canvas:ForceUpdateCanvases ()
+UnityEngine.UI.ScrollRect:EnsureLayoutHasRebuilt () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:637)
+UnityEngine.UI.ScrollRect:LateUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:835)
+
+(Filename: ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs Line: 1980)
+
+The character with Unicode value \u30C8 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [TrackNameText].
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+TMPro.TextMeshProUGUI:SetArraySizes (TMPro.TMP_Text/TextProcessingElement[]) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:1980)
+TMPro.TMP_Text:ParseInputText () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TMP_Text.cs:2157)
+TMPro.TextMeshProUGUI:OnPreRenderCanvas () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:2470)
+TMPro.TextMeshProUGUI:Rebuild (UnityEngine.UI.CanvasUpdate) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:226)
+UnityEngine.UI.CanvasUpdateRegistry:PerformUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/CanvasUpdateRegistry.cs:226)
+UnityEngine.Canvas:SendWillRenderCanvases ()
+UnityEngine.Canvas:ForceUpdateCanvases ()
+UnityEngine.UI.ScrollRect:EnsureLayoutHasRebuilt () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:637)
+UnityEngine.UI.ScrollRect:LateUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:835)
+
+(Filename: ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs Line: 1980)
 
 The character with Unicode value \u30E4 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [TrackNameText].
 UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
@@ -770,23 +939,206 @@ UnityEngine.UI.ScrollRect:LateUpdate () (at ./Library/PackageCache/com.unity.ugu
 
 Unloading 7 Unused Serialized files (Serialized files now loaded: 0)
 Loaded scene 'Temp/__Backupscenes/0.backup'
-	Deserialize:            2.005 ms
-	Integration:            11.546 ms
-	Integration of assets:  0.002 ms
-	Thread Wait Time:       0.009 ms
-	Total Operation Time:   13.562 ms
-Unloading 23 unused Assets / (163.6 KB). Loaded Objects now: 7086.
-Memory consumption went from 0.57 GB to 0.57 GB.
-Total: 12.879300 ms (FindLiveObjects: 0.469300 ms CreateObjectMapping: 0.137300 ms MarkObjects: 11.890000 ms  DeleteObjects: 0.131500 ms)
+	Deserialize:            2.544 ms
+	Integration:            13.575 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.010 ms
+	Total Operation Time:   16.131 ms
+Unloading 23 unused Assets / (484.0 KB). Loaded Objects now: 7236.
+Memory consumption went from 0.61 GB to 0.61 GB.
+Total: 12.565500 ms (FindLiveObjects: 0.577700 ms CreateObjectMapping: 0.180500 ms MarkObjects: 11.459600 ms  DeleteObjects: 0.134800 ms)
 
-MonoPathRemapper: Attempts to remap: 27737; Successful remaps: 14406
-Serialized file version minimum: 23, current 23
+Project ID request failed, Reason: The requested URL returned error: 401 (401).
+Unknown Unity Connect error (400). Please contact support at support@unity.com while processing request "https://services.unity.com/api/unity/legacy/v1/projects/55c416a6-3b2e-48b0-a4fa-d7f9c3d99d13", HTTP error code 401
+.[Licensing::Client] Successfully updated the access token
+[Licensing::Module] Successfully updated access token: "uS7wwocT"... (expires: 2026-11-29T14:39:06Z)
+[Licensing::Client] Successfully resolved entitlement details
+[Licensing::Client] Successfully resolved entitlement details
+UPID Received '55c416a6-3b2e-48b0-a4fa-d7f9c3d99d13'.
+Entering Playmode with Reload Domain disabled.
+If you experience any issues, please disable "Enter Play Mode Options" in Editor Settings
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            2.433 ms
+	Integration:            16.619 ms
+	Integration of assets:  0.001 ms
+	Thread Wait Time:       0.011 ms
+	Total Operation Time:   19.064 ms
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+There are no audio listeners in the scene. Please ensure there is always one audio listener in the scene
+The character with Unicode value \u30E4 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [TrackNameText].
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+TMPro.TextMeshProUGUI:SetArraySizes (TMPro.TMP_Text/TextProcessingElement[]) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:1980)
+TMPro.TMP_Text:ParseInputText () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TMP_Text.cs:2157)
+TMPro.TextMeshProUGUI:OnPreRenderCanvas () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:2470)
+TMPro.TextMeshProUGUI:Rebuild (UnityEngine.UI.CanvasUpdate) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:226)
+UnityEngine.UI.CanvasUpdateRegistry:PerformUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/CanvasUpdateRegistry.cs:226)
+UnityEngine.Canvas:SendWillRenderCanvases ()
+UnityEngine.Canvas:ForceUpdateCanvases ()
+UnityEngine.UI.ScrollRect:EnsureLayoutHasRebuilt () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:637)
+UnityEngine.UI.ScrollRect:LateUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:835)
+
+(Filename: ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs Line: 1980)
+
+The character with Unicode value \u30E9 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [TrackNameText].
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+TMPro.TextMeshProUGUI:SetArraySizes (TMPro.TMP_Text/TextProcessingElement[]) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:1980)
+TMPro.TMP_Text:ParseInputText () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TMP_Text.cs:2157)
+TMPro.TextMeshProUGUI:OnPreRenderCanvas () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:2470)
+TMPro.TextMeshProUGUI:Rebuild (UnityEngine.UI.CanvasUpdate) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:226)
+UnityEngine.UI.CanvasUpdateRegistry:PerformUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/CanvasUpdateRegistry.cs:226)
+UnityEngine.Canvas:SendWillRenderCanvases ()
+UnityEngine.Canvas:ForceUpdateCanvases ()
+UnityEngine.UI.ScrollRect:EnsureLayoutHasRebuilt () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:637)
+UnityEngine.UI.ScrollRect:LateUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:835)
+
+(Filename: ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs Line: 1980)
+
+The character with Unicode value \u30E9 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [TrackNameText].
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+TMPro.TextMeshProUGUI:SetArraySizes (TMPro.TMP_Text/TextProcessingElement[]) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:1980)
+TMPro.TMP_Text:ParseInputText () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TMP_Text.cs:2157)
+TMPro.TextMeshProUGUI:OnPreRenderCanvas () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:2470)
+TMPro.TextMeshProUGUI:Rebuild (UnityEngine.UI.CanvasUpdate) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:226)
+UnityEngine.UI.CanvasUpdateRegistry:PerformUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/CanvasUpdateRegistry.cs:226)
+UnityEngine.Canvas:SendWillRenderCanvases ()
+UnityEngine.Canvas:ForceUpdateCanvases ()
+UnityEngine.UI.ScrollRect:EnsureLayoutHasRebuilt () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:637)
+UnityEngine.UI.ScrollRect:LateUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:835)
+
+(Filename: ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs Line: 1980)
+
+The character with Unicode value \u30E9 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [TrackNameText].
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+TMPro.TextMeshProUGUI:SetArraySizes (TMPro.TMP_Text/TextProcessingElement[]) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:1980)
+TMPro.TMP_Text:ParseInputText () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TMP_Text.cs:2157)
+TMPro.TextMeshProUGUI:OnPreRenderCanvas () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:2470)
+TMPro.TextMeshProUGUI:Rebuild (UnityEngine.UI.CanvasUpdate) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:226)
+UnityEngine.UI.CanvasUpdateRegistry:PerformUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/CanvasUpdateRegistry.cs:226)
+UnityEngine.Canvas:SendWillRenderCanvases ()
+UnityEngine.Canvas:ForceUpdateCanvases ()
+UnityEngine.UI.ScrollRect:EnsureLayoutHasRebuilt () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:637)
+UnityEngine.UI.ScrollRect:LateUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:835)
+
+(Filename: ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs Line: 1980)
+
+The character with Unicode value \u91CD was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [TrackNameText].
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+TMPro.TextMeshProUGUI:SetArraySizes (TMPro.TMP_Text/TextProcessingElement[]) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:1980)
+TMPro.TMP_Text:ParseInputText () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TMP_Text.cs:2157)
+TMPro.TextMeshProUGUI:OnPreRenderCanvas () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:2470)
+TMPro.TextMeshProUGUI:Rebuild (UnityEngine.UI.CanvasUpdate) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:226)
+UnityEngine.UI.CanvasUpdateRegistry:PerformUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/CanvasUpdateRegistry.cs:226)
+UnityEngine.Canvas:SendWillRenderCanvases ()
+UnityEngine.Canvas:ForceUpdateCanvases ()
+UnityEngine.UI.ScrollRect:EnsureLayoutHasRebuilt () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:637)
+UnityEngine.UI.ScrollRect:LateUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:835)
+
+(Filename: ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs Line: 1980)
+
+The character with Unicode value \u97F3 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [TrackNameText].
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+TMPro.TextMeshProUGUI:SetArraySizes (TMPro.TMP_Text/TextProcessingElement[]) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:1980)
+TMPro.TMP_Text:ParseInputText () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TMP_Text.cs:2157)
+TMPro.TextMeshProUGUI:OnPreRenderCanvas () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:2470)
+TMPro.TextMeshProUGUI:Rebuild (UnityEngine.UI.CanvasUpdate) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:226)
+UnityEngine.UI.CanvasUpdateRegistry:PerformUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/CanvasUpdateRegistry.cs:226)
+UnityEngine.Canvas:SendWillRenderCanvases ()
+UnityEngine.Canvas:ForceUpdateCanvases ()
+UnityEngine.UI.ScrollRect:EnsureLayoutHasRebuilt () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:637)
+UnityEngine.UI.ScrollRect:LateUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:835)
+
+(Filename: ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs Line: 1980)
+
+The character with Unicode value \u30C6 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [TrackNameText].
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+TMPro.TextMeshProUGUI:SetArraySizes (TMPro.TMP_Text/TextProcessingElement[]) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:1980)
+TMPro.TMP_Text:ParseInputText () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TMP_Text.cs:2157)
+TMPro.TextMeshProUGUI:OnPreRenderCanvas () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:2470)
+TMPro.TextMeshProUGUI:Rebuild (UnityEngine.UI.CanvasUpdate) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:226)
+UnityEngine.UI.CanvasUpdateRegistry:PerformUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/CanvasUpdateRegistry.cs:226)
+UnityEngine.Canvas:SendWillRenderCanvases ()
+UnityEngine.Canvas:ForceUpdateCanvases ()
+UnityEngine.UI.ScrollRect:EnsureLayoutHasRebuilt () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:637)
+UnityEngine.UI.ScrollRect:LateUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:835)
+
+(Filename: ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs Line: 1980)
+
+The character with Unicode value \u30C8 was not found in the [LiberationSans SDF] font asset or any potential fallbacks. It was replaced by Unicode character \u25A1 in text object [TrackNameText].
+UnityEngine.Debug:ExtractStackTraceNoAlloc (byte*,int,string)
+UnityEngine.StackTraceUtility:ExtractStackTrace ()
+UnityEngine.DebugLogHandler:Internal_Log (UnityEngine.LogType,UnityEngine.LogOption,string,UnityEngine.Object)
+UnityEngine.DebugLogHandler:LogFormat (UnityEngine.LogType,UnityEngine.Object,string,object[])
+UnityEngine.Logger:Log (UnityEngine.LogType,object,UnityEngine.Object)
+UnityEngine.Debug:LogWarning (object,UnityEngine.Object)
+TMPro.TextMeshProUGUI:SetArraySizes (TMPro.TMP_Text/TextProcessingElement[]) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:1980)
+TMPro.TMP_Text:ParseInputText () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TMP_Text.cs:2157)
+TMPro.TextMeshProUGUI:OnPreRenderCanvas () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:2470)
+TMPro.TextMeshProUGUI:Rebuild (UnityEngine.UI.CanvasUpdate) (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs:226)
+UnityEngine.UI.CanvasUpdateRegistry:PerformUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/CanvasUpdateRegistry.cs:226)
+UnityEngine.Canvas:SendWillRenderCanvases ()
+UnityEngine.Canvas:ForceUpdateCanvases ()
+UnityEngine.UI.ScrollRect:EnsureLayoutHasRebuilt () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:637)
+UnityEngine.UI.ScrollRect:LateUpdate () (at ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/UGUI/UI/Core/ScrollRect.cs:835)
+
+(Filename: ./Library/PackageCache/com.unity.ugui@eb824e41fbc7/Runtime/TMP/TextMeshProUGUI.cs Line: 1980)
+
+Unloading 8 Unused Serialized files (Serialized files now loaded: 0)
+Loaded scene 'Temp/__Backupscenes/0.backup'
+	Deserialize:            3.503 ms
+	Integration:            12.837 ms
+	Integration of assets:  0.004 ms
+	Thread Wait Time:       0.012 ms
+	Total Operation Time:   16.356 ms
+Unloading 22 unused Assets / (219.2 KB). Loaded Objects now: 7249.
+Memory consumption went from 0.61 GB to 0.61 GB.
+Total: 13.105600 ms (FindLiveObjects: 0.495100 ms CreateObjectMapping: 0.308900 ms MarkObjects: 11.949500 ms  DeleteObjects: 0.141700 ms)
+
+Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
+Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '4c4863529adc9ac14970731e8a5da60e') in 0.004 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=e27b047e3559935d81d11e8d5dd7411e StaticDependenciesID=a4661aca7a2be7b6d5e28438e344ffeb 
+Asset Pipeline Refresh (id=9759b4830756c5048965928216a02b74): Total: 0.055 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Importing 'GUID: 99c9720ab356a0642a771bea13969a05 - Path: Assets/Scenes/SampleScene.unity' with importer (DefaultImporter)
+Imported 'GUID: 99c9720ab356a0642a771bea13969a05' -> (Import Result ID: '934add4253238b572fa58f43c2338732') in 0.006 seconds [static dependencies only]. Details - ImportResultOutputID=b4491ddbae88a879b6308480a6079ca7 DependenciesID=bf34603704a10160c9bfc6a7c64dd0bf StaticDependenciesID=7bad42ea2fc982f79e7339ec610950a3 
+Asset Pipeline Refresh (id=f23e0cd901291bb4aa755129d9b721a8): Total: 0.041 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+MonoPathRemapper: Attempts to remap: 28306; Successful remaps: 14518
+Serialized file version minimum: 22, current 23
 [LAYOUT] About to save layout D:\-R_o_t_s-\UserSettings\Layouts\default-6000.dwlt
 [LAYOUT] About to save layout C:/Users/Antal/AppData/Roaming/Unity/Editor-5.x/Preferences\Layouts\current\default-6000.dwlt
-Killing ADB server in 0,0483864 seconds.
-Importing 'GUID: 00000000000000009000000000000000 - Path: ProjectSettings/QualitySettings.asset' with importer (LibraryAssetImporter)
-Imported 'GUID: 00000000000000009000000000000000' -> (Import Result ID: '4c4863529adc9ac14970731e8a5da60e') in 0.007 seconds [static dependencies only]. Details - ImportResultOutputID=2a108b3da874f726c62fbe5f12be4a8a DependenciesID=e27b047e3559935d81d11e8d5dd7411e StaticDependenciesID=a4661aca7a2be7b6d5e28438e344ffeb 
-Asset Pipeline Refresh (id=499ca55c2b21ac745bde8538f0ff5c77): Total: 0.057 seconds - Initiated by StopAssetImportingV2(NoUpdateAssetOptions)
+Killing ADB server in 0,0443307 seconds.
 Input System module state changed to: ShutdownInProgress.
 Input Polling Thread exited.
 Input System module state changed to: Shutdown.
@@ -803,17 +1155,13 @@ Shut down UDS service system complete
 AcceleratorClientConnectionCallback - disconnected - :0
 Cleanup mono
 CodeReloadManager destroyed
-abort_threads: Failed aborting id: 0000000000004AA4, mono_thread_manage will ignore it
+abort_threads: Failed aborting id: 000000000000315C, mono_thread_manage will ignore it
 
-abort_threads: Failed aborting id: 0000000000005734, mono_thread_manage will ignore it
+abort_threads: Failed aborting id: 000000000000315C, mono_thread_manage will ignore it
 
-abort_threads: Failed aborting id: 0000000000004AA4, mono_thread_manage will ignore it
-
-abort_threads: Failed aborting id: 0000000000005734, mono_thread_manage will ignore it
-
-debugger-agent: Unable to listen on 4860
+debugger-agent: Unable to listen on 4864
 VBCSCompilerPreWarmer: requested VBCSCompiler shutdown
 Checking for leaked weakptr:
   Found no leaked weakptrs.
 [Package Manager] Server process was shutdown
-##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1795941990616,"processId":22080,"allocatedMemory":17611335,"memoryLabels":[{"Default":203117},{"Permanent":15516},{"NewDelete":71585},{"Thread":4206112},{"Manager":820192},{"VertexData":8},{"Geometry":824},{"Texture":24},{"Shader":859331},{"Material":132},{"GfxDevice":63384},{"GfxThread":1536},{"Animation":952},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":159096},{"Input":45280},{"JobScheduler":256},{"TextLib":25323},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1286480},{"BaseObject":48976},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":16304},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":896956},{"StaticString":3808},{"Utility":2674426},{"Curl":48},{"PoolAlloc":2360},{"AI":80},{"TypeTree":407229},{"ScriptManager":12656},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":8736},{"WebRequest":19603},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":540},{"Camera":729},{"Secure":265},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"EntityIdStore":33088},{"Gui":268574},{"EditorUtility":408865},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4516871},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36918},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":260},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3600},{"Windowing":456},{"Licensing":12805},{"AssetReference":32},{"IPCStream":32}]}
+##utp:{"type":"MemoryLeaks","version":2,"phase":"Immediate","time":1795956033372,"processId":6132,"allocatedMemory":34894314,"memoryLabels":[{"Default":16539859},{"Permanent":15516},{"NewDelete":73185},{"Thread":4206408},{"Manager":820160},{"VertexData":8},{"Geometry":824},{"Texture":24},{"Shader":859331},{"Material":132},{"GfxDevice":64728},{"GfxThread":2304},{"Animation":952},{"FreeType":8},{"FontEngine":736},{"Physics":1970},{"Physics2D":16},{"Serialization":222760},{"Input":45280},{"JobScheduler":256},{"TextLib":25323},{"Mono":48},{"MonoCode":64},{"ScriptingNativeRuntime":1308712},{"BaseObject":49040},{"Resource":1444},{"Renderer":2504},{"Transform":4781},{"File":25211},{"WebCam":616},{"Culling":32},{"Terrain":11442},{"Wind":24},{"STL":40},{"String":1221902},{"StaticString":3808},{"Utility":2674426},{"Curl":48},{"PoolAlloc":2360},{"AI":80},{"TypeTree":409525},{"ScriptManager":12656},{"CodeReload":448},{"RuntimeInitializeOnLoadManager":64},{"Sprites":102},{"SpriteAtlas":120},{"GI":7816},{"Director":8296},{"CloudService":7296},{"WebRequest":8555},{"VR":49650},{"SceneManager":608},{"Video":208},{"LazyScriptCache":32},{"NativeArray":540},{"Camera":729},{"Secure":265},{"SerializationCache":9256},{"APIUpdating":10320},{"Subsystems":336},{"VirtualTexturing":57888},{"StaticSafetyDebugInfo":278528},{"Analytics":768},{"Hierarchy":1188},{"UIElements":40},{"CoreStats":14456},{"Identifiers":7152},{"EntityIdStore":33088},{"Gui":803470},{"EditorUtility":409537},{"VersionControl":8},{"Undo":931},{"AssetDatabase":4516951},{"AssetImporter":40},{"EditorGi":328},{"UnityConnect":36918},{"Upm":1988},{"UpmDiagnostics":8},{"AssetCompliance":96},{"DrivenProperties":72},{"LocalIPC":260},{"ProfilerEditor":9746},{"CoreBusinessMetrics":3600},{"Windowing":456},{"Licensing":12805},{"AssetReference":32},{"IPCStream":32}]}

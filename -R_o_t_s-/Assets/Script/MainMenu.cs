@@ -24,7 +24,8 @@ public class MainMenu : MonoBehaviour
     [Header("Элементы интерфейса")]
     public GameObject gameTitle;
     public GameObject trackListPanel;
-    public Image menuBackground; // <--- НОВОЕ ПОЛЕ ДЛЯ ФОНА КАНВАСА
+    public Image menuBackground;
+    public GameObject lanesContainer;
 
     [Header("Элементы настроек")]
     public Slider volumeSlider;
@@ -49,6 +50,7 @@ public class MainMenu : MonoBehaviour
         if (trackListPanel != null) trackListPanel.SetActive(false);
         if (loadingPanel != null) loadingPanel.SetActive(false);
         if (pausePanel != null) pausePanel.SetActive(false);
+        if (lanesContainer != null) lanesContainer.SetActive(false);
 
         LoadSettings();
         RefreshTrackList();
@@ -101,7 +103,6 @@ public class MainMenu : MonoBehaviour
         menuCamera.SetActive(false);
         gameCamera.SetActive(true);
 
-        // ВЫКЛЮЧАЕМ ФОН КАНВАСА (чтобы увидеть игру)
         if (menuBackground != null)
             menuBackground.enabled = false;
 
@@ -121,7 +122,14 @@ public class MainMenu : MonoBehaviour
         }
 
         yield return new WaitForSeconds(2f);
+
+        // 1. УБИРАЕМ ЭКРАН ЗАГРУЗКИ
         loadingPanel.SetActive(false);
+
+        // 2. И ТОЛЬКО ТЕПЕРЬ ВКЛЮЧАЕМ ДОРОЖКИ
+        if (lanesContainer != null)
+            lanesContainer.SetActive(true);
+
         yield return new WaitForSeconds(2f);
 
         if (audioSource.clip != null)
@@ -137,6 +145,10 @@ public class MainMenu : MonoBehaviour
         Time.timeScale = 0f;
         audioSource.Pause();
         pausePanel.SetActive(true);
+
+        // Прячем дорожки во время паузы
+        if (lanesContainer != null)
+            lanesContainer.SetActive(false);
     }
 
     public void ResumeGame()
@@ -145,6 +157,10 @@ public class MainMenu : MonoBehaviour
         Time.timeScale = 1f;
         audioSource.UnPause();
         pausePanel.SetActive(false);
+
+        // Показываем дорожки обратно
+        if (lanesContainer != null)
+            lanesContainer.SetActive(true);
     }
 
     public void RestartTrack()
@@ -171,9 +187,11 @@ public class MainMenu : MonoBehaviour
         gameCamera.SetActive(false);
         menuCamera.SetActive(true);
 
-        // ВКЛЮЧАЕМ ФОН КАНВАСА ОБРАТНО
         if (menuBackground != null)
             menuBackground.enabled = true;
+
+        if (lanesContainer != null)
+            lanesContainer.SetActive(false);
 
         mainMenuPanel.SetActive(true);
         gameTitle.SetActive(true);
