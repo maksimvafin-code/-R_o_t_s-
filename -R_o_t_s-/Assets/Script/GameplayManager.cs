@@ -7,38 +7,42 @@ public class GameplayManager : MonoBehaviour
     public RectTransform[] laneContainers;
     public HitZone[] hitZones;
     public AudioSource musicSource;
+    public ScoreManager scoreManager;
 
     private float spawnTimer = 0f;
     private float timeBetweenNotes = 0.5f;
     private Key[] laneKeys = new Key[5];
+    private bool wasPlaying = false;
 
     void Start()
     {
         for (int i = 0; i < 5; i++)
         {
-            string defaultKey = GetDefaultKey(i);
-            string savedKey = PlayerPrefs.GetString($"LaneKey_{i}", defaultKey);
-
-            if (System.Enum.TryParse(savedKey, out Key parsedKey))
-            {
-                laneKeys[i] = parsedKey;
-            }
-            else
-            {
-                System.Enum.TryParse(defaultKey, out laneKeys[i]);
-            }
+            string savedKey = PlayerPrefs.GetString($"LaneKey_{i}", GetDefaultKey(i));
+            System.Enum.TryParse<Key>(savedKey, true, out laneKeys[i]);
         }
     }
 
     void Update()
     {
-        if (musicSource != null && musicSource.isPlaying)
+        if (musicSource != null && musicSource.clip != null)
         {
-            spawnTimer += Time.deltaTime;
-            if (spawnTimer >= timeBetweenNotes)
+            // Если музыка играет - спавним ноты
+            if (musicSource.isPlaying)
             {
-                SpawnNote(Random.Range(0, 5));
-                spawnTimer = 0f;
+                wasPlaying = true;
+                spawnTimer += Time.deltaTime;
+                if (spawnTimer >= timeBetweenNotes)
+                {
+                    SpawnNote(Random.Range(0, 5));
+                    spawnTimer = 0f;
+                }
+            }
+            // Проверяем, что музыка реально ДОИГРАЛА до конца (а не просто свернули игру)
+            else if (wasPlaying && musicSource.time >= musicSource.clip.length - 0.1f)
+            {
+                wasPlaying = false;
+                EndGame();
             }
         }
 
@@ -54,21 +58,22 @@ public class GameplayManager : MonoBehaviour
         }
     }
 
+    void EndGame()
+    {
+        MainMenu menu = FindAnyObjectByType<MainMenu>();
+        if (menu != null) menu.ShowEndScreen();
+    }
+
     void CheckHit(int laneIndex)
     {
-        // Современный метод вместо FindObjectsOfType
-        NoteMover[] activeNotes = FindObjectsByType<NoteMover>(FindObjectsSortMode.None);
-
+        NoteMover[] activeNotes = FindObjectsByType<NoteMover>(FindObjectsInactive.Exclude);
         foreach (NoteMover note in activeNotes)
         {
-            if (note.laneIndex == laneIndex)
+            if (note.laneIndex == laneIndex && hitZones[laneIndex].CheckHit(note))
             {
-                if (hitZones[laneIndex].CheckHit(note))
-                {
-                    Destroy(note.gameObject);
-                    Debug.Log($"Попадание в дорожку {laneIndex}!");
-                    break;
-                }
+                if (scoreManager != null) scoreManager.AddHit();
+                Destroy(note.gameObject);
+                break;
             }
         }
     }
@@ -78,7 +83,6 @@ public class GameplayManager : MonoBehaviour
         GameObject newNote = Instantiate(notePrefab, laneContainers[laneIndex]);
         RectTransform noteRect = newNote.GetComponent<RectTransform>();
         NoteMover mover = newNote.GetComponent<NoteMover>();
-
         mover.laneIndex = laneIndex;
 
         noteRect.anchorMin = new Vector2(0.5f, 1f);
@@ -89,14 +93,7 @@ public class GameplayManager : MonoBehaviour
 
     private string GetDefaultKey(int index)
     {
-        switch (index)
-        {
-            case 0: return "D";
-            case 1: return "F";
-            case 2: return "J";
-            case 3: return "K";
-            case 4: return "L";
-            default: return "D";
-        }
+        string[] keys = { "d", "f", "j", "k", "l" };
+        return keys[index];
     }
 }

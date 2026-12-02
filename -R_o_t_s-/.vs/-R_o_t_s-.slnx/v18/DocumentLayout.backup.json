@@ -3,12 +3,24 @@
   "WorkspaceRootPath": "D:\\-R_o_t_s-\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\-r_o_t_s-\\assets\\script\\tilemover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\tilemover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\-r_o_t_s-\\assets\\script\\audiovisualizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\audiovisualizer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\-r_o_t_s-\\assets\\script\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\mainmenu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\-r_o_t_s-\\assets\\script\\gameplaymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\gameplaymanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\-r_o_t_s-\\assets\\script\\keybindui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\keybindui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\-r_o_t_s-\\assets\\script\\scoremanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\scoremanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\-r_o_t_s-\\assets\\script\\notemover.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -17,6 +29,10 @@
     {
       "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\-r_o_t_s-\\assets\\script\\hitzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\hitzone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|d:\\-r_o_t_s-\\assets\\script\\keybindui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B4CD19DA-EE08-5225-FB19-1D0DFA4113DD}|Assembly-CSharp.csproj|solutionrelative:assets\\script\\keybindui.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,55 +42,103 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 1,
+          "SelectedChildIndex": 0,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "KeybindUI.cs",
-              "DocumentMoniker": "D:\\-R_o_t_s-\\Assets\\Script\\KeybindUI.cs",
-              "RelativeDocumentMoniker": "Assets\\Script\\KeybindUI.cs",
-              "ToolTip": "D:\\-R_o_t_s-\\Assets\\Script\\KeybindUI.cs",
-              "RelativeToolTip": "Assets\\Script\\KeybindUI.cs",
-              "ViewState": "AgIAACEAAAAAAAAAAAAQwDkAAAABAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "TileMover.cs",
+              "DocumentMoniker": "D:\\-R_o_t_s-\\Assets\\Script\\TileMover.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\TileMover.cs",
+              "ToolTip": "D:\\-R_o_t_s-\\Assets\\Script\\TileMover.cs",
+              "RelativeToolTip": "Assets\\Script\\TileMover.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAQwDwAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T14:38:56.189Z",
+              "WhenOpened": "2026-12-01T13:29:59.888Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "GameplayManager.cs",
-              "DocumentMoniker": "D:\\-R_o_t_s-\\Assets\\Script\\GameplayManager.cs",
-              "RelativeDocumentMoniker": "Assets\\Script\\GameplayManager.cs",
-              "ToolTip": "D:\\-R_o_t_s-\\Assets\\Script\\GameplayManager.cs",
-              "RelativeToolTip": "Assets\\Script\\GameplayManager.cs",
-              "ViewState": "AgIAAFAAAAAAAAAAAAAQwGUAAAABAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "AudioVisualizer.cs",
+              "DocumentMoniker": "D:\\-R_o_t_s-\\Assets\\Script\\AudioVisualizer.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\AudioVisualizer.cs",
+              "ToolTip": "D:\\-R_o_t_s-\\Assets\\Script\\AudioVisualizer.cs",
+              "RelativeToolTip": "Assets\\Script\\AudioVisualizer.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAmwCgAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-11-30T14:27:39.585Z",
+              "WhenOpened": "2026-12-01T13:17:31.537Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
+              "Title": "MainMenu.cs",
+              "DocumentMoniker": "D:\\-R_o_t_s-\\Assets\\Script\\MainMenu.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\MainMenu.cs",
+              "ToolTip": "D:\\-R_o_t_s-\\Assets\\Script\\MainMenu.cs",
+              "RelativeToolTip": "Assets\\Script\\MainMenu.cs",
+              "ViewState": "AgIAAAoBAAAAAAAAAAAgwB0BAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T12:50:39.602Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ScoreManager.cs",
+              "DocumentMoniker": "D:\\-R_o_t_s-\\Assets\\Script\\ScoreManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\ScoreManager.cs",
+              "ToolTip": "D:\\-R_o_t_s-\\Assets\\Script\\ScoreManager.cs",
+              "RelativeToolTip": "Assets\\Script\\ScoreManager.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAcwCkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-01T12:32:32.261Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "KeybindUI.cs",
+              "DocumentMoniker": "D:\\-R_o_t_s-\\Assets\\Script\\KeybindUI.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\KeybindUI.cs",
+              "ToolTip": "D:\\-R_o_t_s-\\Assets\\Script\\KeybindUI.cs",
+              "RelativeToolTip": "Assets\\Script\\KeybindUI.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T14:38:56.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GameplayManager.cs",
+              "DocumentMoniker": "D:\\-R_o_t_s-\\Assets\\Script\\GameplayManager.cs",
+              "RelativeDocumentMoniker": "Assets\\Script\\GameplayManager.cs",
+              "ToolTip": "D:\\-R_o_t_s-\\Assets\\Script\\GameplayManager.cs",
+              "RelativeToolTip": "Assets\\Script\\GameplayManager.cs",
+              "ViewState": "AgIAAFAAAAAAAAAAAAAQwGIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-30T14:27:39.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
               "Title": "NoteMover.cs",
               "DocumentMoniker": "D:\\-R_o_t_s-\\Assets\\Script\\NoteMover.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\NoteMover.cs",
               "ToolTip": "D:\\-R_o_t_s-\\Assets\\Script\\NoteMover.cs",
               "RelativeToolTip": "Assets\\Script\\NoteMover.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAqwB4AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-30T14:25:45.687Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 6,
               "Title": "HitZone.cs",
               "DocumentMoniker": "D:\\-R_o_t_s-\\Assets\\Script\\HitZone.cs",
               "RelativeDocumentMoniker": "Assets\\Script\\HitZone.cs",
               "ToolTip": "D:\\-R_o_t_s-\\Assets\\Script\\HitZone.cs",
               "RelativeToolTip": "Assets\\Script\\HitZone.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-11-30T14:24:14.852Z"
             }
