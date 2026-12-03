@@ -14,7 +14,7 @@ public class KeybindUI : MonoBehaviour
     {
         string defaultKey = GetDefaultKey(laneIndex);
         string savedKey = PlayerPrefs.GetString($"LaneKey_{laneIndex}", defaultKey);
-        keyText.text = savedKey.ToUpper(); // Показываем красиво (большими буквами)
+        keyText.text = savedKey;
     }
 
     public void OnRebindButtonClicked()
@@ -32,21 +32,19 @@ public class KeybindUI : MonoBehaviour
             {
                 if (key.wasPressedThisFrame)
                 {
-                    // Игнорируем модификаторы
+                    // Игнорируем модификаторы (Shift, Ctrl, Alt, CapsLock и т.д.)
                     if (key.keyCode == Key.LeftShift || key.keyCode == Key.RightShift ||
                         key.keyCode == Key.LeftCtrl || key.keyCode == Key.RightCtrl ||
                         key.keyCode == Key.LeftAlt || key.keyCode == Key.RightAlt ||
                         key.keyCode == Key.CapsLock)
                     {
-                        continue;
+                        continue; // Пропускаем эту клавишу и ждем следующую
                     }
 
-                    // Сохраняем в нижнем регистре (например, "space" или "comma")
-                    string keyName = key.name.ToLower();
-                    PlayerPrefs.SetString($"LaneKey_{laneIndex}", keyName);
+                    // Сохраняем физическое имя клавиши (не зависит от языка)
+                    PlayerPrefs.SetString($"LaneKey_{laneIndex}", key.name);
                     PlayerPrefs.Save();
-
-                    keyText.text = keyName.ToUpper(); // Отображаем на экране
+                    keyText.text = key.name; // Показываем игроку (например, "D" или "Space")
                     isWaitingForInput = false;
                     break;
                 }
@@ -58,12 +56,12 @@ public class KeybindUI : MonoBehaviour
     {
         switch (index)
         {
-            case 0: return "d";
-            case 1: return "f";
-            case 2: return "j";
-            case 3: return "k";
-            case 4: return "l";
-            default: return "d";
+            case 0: return "D";
+            case 1: return "F";
+            case 2: return "J";
+            case 3: return "K";
+            case 4: return "L";
+            default: return "D";
         }
     }
 }
