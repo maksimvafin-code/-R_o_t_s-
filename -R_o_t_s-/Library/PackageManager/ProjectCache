@@ -5,7 +5,7 @@ m_ProjectFiles:
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639318983518961378
+      ticks: 639322264306719148
     m_Hash: 1452333831
   m_LockFileStatus:
     m_FilePath: D:/-R_o_t_s-/Packages/packages-lock.json
@@ -13,7 +13,7 @@ m_ProjectFiles:
     m_ContentTrackingEnabled: 1
     m_ModificationDate:
       serializedVersion: 2
-      ticks: 639318983519001372
+      ticks: 639322264306759089
     m_Hash: 3160277261
 m_EmbeddedPackageManifests:
   m_ManifestsStatus: {}
@@ -582,9 +582,11 @@ m_ResolvedPackages:
     - 1.19.0
     - 1.20.0
     - 1.20.1
+    - 1.20.2
     compatible:
     - 1.20.1
-    recommended: 1.20.1
+    - 1.20.2
+    recommended: 1.20.2
     deprecated: []
   dependencies:
   - name: com.unity.modules.uielements
